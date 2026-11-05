@@ -31,15 +31,15 @@ Originally made for the [**Flavortown WebOS Jam**](https://flavortown.hackclub.c
 
 **Shifty, Mystery Man, Jen** ―― Eshan Does (me)  
 **Juniper** ―― Strawberry Snapdragon  
-**Syntrex** ―― insurgingarc  
-**Omega, Omex** ―― Brojogon  
+**Syntrex, Iniquitia** ―― insurgingarc  
+**Onyx** ―― Brojogon  
 **Vixie, Lacera, Seraphim/Solaire** ―― CDE/Cassidy  
 **All the Graces** ―― Skye/April  
 **Entropy** ―― EdibleEntropy  
 **Ravenpaw** ―― Suggested by Ryuga, from the Warrior Cats series  
-**WCA!Ravenpaw** ―― Suggested by Ryuga, from the fanmade Warrior Cats Animated series, originally from the Warrior Cats Series
+**WCA!Ravenpaw** ―― Suggested by Ryuga, from the fanmade Warrior Cats Animated series
 **Fecto Elfilis** ―― Suggested by Eshan Does, from the Kirby series
-**Jett** ―― Brilliant.org  
+**Jett** ―― Suggested by Eshan Does, from Brilliant.org  
 **The Puppet of Fate** ―― The Masters of Fate  
 
 
@@ -48,7 +48,7 @@ Originally made for the [**Flavortown WebOS Jam**](https://flavortown.hackclub.c
 **Ryuga** ―― Moderator, wrote Ravenpaw character note and Warrior Cats trivia  
 **Skye/April** ―― Moderator, wrote the Grace character notes  
 **Snapdragon** ―― Owner of the Technical Difficulties Discord server, gave the idea for character files and for Silksong trivia
-**CDE/Cassidy** ―― Moderator, helped give the idea of involving Fecto Elfilis
+**CDE/Cassidy** ―― Moderator, helped give the idea of involving Fecto Elfilis, did a lot of things with Seraphim
 **insurgingarc** ―― Did anything involving Syntrex
 
 
