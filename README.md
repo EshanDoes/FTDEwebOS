@@ -37,8 +37,8 @@ Originally made for the [**Flavortown WebOS Jam**](https://flavortown.hackclub.c
 **All the Graces** ―― Skye/April  
 **Entropy** ―― EdibleEntropy  
 **Ravenpaw** ―― Suggested by Ryuga, from the Warrior Cats series  
-**WCA!Ravenpaw** ―― Suggested by Ryuga, from the fanmade Warrior Cats Animated series
-**Fecto Elfilis** ―― Suggested by Eshan Does, from the Kirby series
+**WCA!Ravenpaw** ―― Suggested by Ryuga, from the fanmade Warrior Cats Animated series  
+**Fecto Elfilis** ―― Suggested by Eshan Does, from the Kirby series  
 **Jett** ―― Suggested by Eshan Does, from Brilliant.org  
 **The Puppet of Fate** ―― The Masters of Fate  
 
